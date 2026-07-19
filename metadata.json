@@ -1,0 +1,6 @@
+{
+  "name": "Cubist AI",
+  "description": "An analytical and synthetic learning platform for deconstructing artificial intelligence into architectural, multi-agent frameworks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
